@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "name": "Alice Johnson",
+    "email": "alice@example.com",
+    "age": 34,
+    "smoker": false,
+    "region": "northeast"
+  },
+  {
+    "id": 2,
+    "name": "Bob Smith",
+    "email": "bob@example.com",
+    "age": 45,
+    "smoker": true,
+    "region": "southeast"
+  },
+  {
+    "id": 3,
+    "name": "Carla Gomez",
+    "email": "carla@example.com",
+    "age": 28,
+    "smoker": false,
+    "region": "southwest"
+  },
+  {
+    "id": 4,
+    "name": "David Lee",
+    "email": "david@example.com",
+    "age": 52,
+    "smoker": true,
+    "region": "northwest"
+  },
+  {
+    "id": 5,
+    "name": "Emma Brown",
+    "email": "emma@example.com",
+    "age": 39,
+    "smoker": false,
+    "region": "northeast"
+  },
+  {
+    "id": 6,
+    "name": "Devi R",
+    "email": "deva@example.com",
+    "age": 45,
+    "smoker": false,
+    "region": "northeast"
+  },
+  {
+    "id": 7,
+    "name": "string",
+    "email": "string",
+    "age": 0,
+    "smoker": true,
+    "region": "string"
+  }
+]
