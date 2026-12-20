@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git status)",
+      "Bash(git diff *)",
+      "Bash(git log *)"
+    ],
+    "deny": [
+      "Read(./.venv/**)",
+      "Read(./venv/**)",
+      "Read(./node_modules/**)",
+      "Read(./.idea/**)"
+    ]
+  }
+}
